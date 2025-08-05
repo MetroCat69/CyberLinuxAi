@@ -1,0 +1,22 @@
+[project]
+name = "sans-is-ness"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "elasticsearch==8.18.1",
+    "elasticsearch-dsl>=8.18.0",
+    "langchain>=0.3.25",
+    "langchain-core>=0.3.65",
+    "langchain-openai>=0.3.23",
+    "langgraph>=0.4.8",
+    "numpy>=2.3.0",
+    "openai>=1.86.0",
+    "pandas>=2.3.0",
+    "pydantic>=2.11.7",
+    "pytest>=8.4.0",
+    "rich>=14.0.0",
+    "streamlit>=1.45.1",
+    "typer>=0.16.0",
+]

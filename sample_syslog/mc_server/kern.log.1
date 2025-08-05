@@ -1,0 +1,136 @@
+Mar 13 22:16:17 localhost kernel: [11342490.414284] Server thread invoked oom-killer: gfp_mask=0x100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+Mar 13 22:16:17 localhost kernel: [11342490.415720] CPU: 0 PID: 1456863 Comm: Server thread Not tainted 5.10.0-18-amd64 #1 Debian 5.10.140-1
+Mar 13 22:16:17 localhost kernel: [11342490.416815] Hardware name: Linode Compute Instance, BIOS Not Specified 
+Mar 13 22:16:17 localhost kernel: [11342490.417646] Call Trace:
+Mar 13 22:16:17 localhost kernel: [11342490.418009]  dump_stack+0x6b/0x83
+Mar 13 22:16:17 localhost kernel: [11342490.418436]  dump_header+0x4a/0x1f4
+Mar 13 22:16:17 localhost kernel: [11342490.418904]  oom_kill_process.cold+0xb/0x10
+Mar 13 22:16:17 localhost kernel: [11342490.419423]  out_of_memory+0x1bd/0x4e0
+Mar 13 22:16:17 localhost kernel: [11342490.419896]  __alloc_pages_slowpath.constprop.0+0xb90/0xc60
+Mar 13 22:16:17 localhost kernel: [11342490.420598]  __alloc_pages_nodemask+0x2de/0x310
+Mar 13 22:16:17 localhost kernel: [11342490.421204]  pagecache_get_page+0x175/0x390
+Mar 13 22:16:17 localhost kernel: [11342490.421750]  filemap_fault+0x6a2/0x900
+Mar 13 22:16:17 localhost kernel: [11342490.422241]  ext4_filemap_fault+0x2d/0x50 [ext4]
+Mar 13 22:16:17 localhost kernel: [11342490.422814]  __do_fault+0x37/0x170
+Mar 13 22:16:17 localhost kernel: [11342490.423249]  handle_mm_fault+0x1208/0x1c10
+Mar 13 22:16:17 localhost kernel: [11342490.423765]  do_user_addr_fault+0x1b8/0x400
+Mar 13 22:16:17 localhost kernel: [11342490.424288]  ? switch_fpu_return+0x44/0xc0
+Mar 13 22:16:17 localhost kernel: [11342490.424800]  exc_page_fault+0x78/0x160
+Mar 13 22:16:17 localhost kernel: [11342490.425271]  ? asm_exc_page_fault+0x8/0x30
+Mar 13 22:16:17 localhost kernel: [11342490.425785]  asm_exc_page_fault+0x1e/0x30
+Mar 13 22:16:17 localhost kernel: [11342490.426284] RIP: 0033:0x7fbeb8d8e780
+Mar 13 22:16:17 localhost kernel: [11342490.426766] Code: Unable to access opcode bytes at RIP 0x7fbeb8d8e756.
+Mar 13 22:16:17 localhost kernel: [11342490.427547] RSP: 002b:00007fbe7defd2d8 EFLAGS: 00010246
+Mar 13 22:16:17 localhost kernel: [11342490.428202] RAX: 00000000cdc50300 RBX: 00000000cc697828 RCX: 0000000000000001
+Mar 13 22:16:17 localhost kernel: [11342490.429064] RDX: 00000000cdc50300 RSI: 00000000ccd48fb0 RDI: 0000000000000001
+Mar 13 22:16:17 localhost kernel: [11342490.429936] RBP: 00007fbe7defd2e0 R08: 00000000010abcd0 R09: 0000000000000001
+Mar 13 22:16:17 localhost kernel: [11342490.430784] R10: 00007fbeb9d2d850 R11: 00000000000467b8 R12: 0000000000000000
+Mar 13 22:16:17 localhost kernel: [11342490.431676] R13: 000000007f7fffff R14: 00000000c3340000 R15: 00007fbe9490cef0
+Mar 13 22:16:17 localhost kernel: [11342490.432670] Mem-Info:
+Mar 13 22:16:17 localhost kernel: [11342490.433004] active_anon:235137 inactive_anon:233336 isolated_anon:0
+Mar 13 22:16:17 localhost kernel: [11342490.433004]  active_file:12 inactive_file:43 isolated_file:0
+Mar 13 22:16:17 localhost kernel: [11342490.433004]  unevictable:0 dirty:2 writeback:1
+Mar 13 22:16:17 localhost kernel: [11342490.433004]  slab_reclaimable:4895 slab_unreclaimable:7759
+Mar 13 22:16:17 localhost kernel: [11342490.433004]  mapped:1 shmem:2 pagetables:2400 bounce:0
+Mar 13 22:16:17 localhost kernel: [11342490.433004]  free:13698 free_pcp:292 free_cma:0
+Mar 13 22:16:17 localhost kernel: [11342490.437019] Node 0 active_anon:940548kB inactive_anon:933344kB active_file:48kB inactive_file:172kB unevictable:0kB isolated(anon):0kB isolated(file):0kB mapped:4kB dirty:8kB writeback:4kB shmem:8kB shmem_thp: 0kB shmem_pmdmapped: 0kB anon_thp: 1286144kB writeback_tmp:0kB kernel_stack:2896kB all_unreclaimable? yes
+Mar 13 22:16:17 localhost kernel: [11342490.440555] Node 0 DMA free:8084kB min:356kB low:444kB high:532kB reserved_highatomic:0KB active_anon:6148kB inactive_anon:1596kB active_file:0kB inactive_file:0kB unevictable:0kB writepending:0kB present:15992kB managed:15908kB mlocked:0kB pagetables:12kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+Mar 13 22:16:17 localhost kernel: [11342490.443818] lowmem_reserve[]: 0 1934 1934 1934 1934
+Mar 13 22:16:17 localhost kernel: [11342490.444420] Node 0 DMA32 free:46708kB min:44696kB low:55868kB high:67040kB reserved_highatomic:0KB active_anon:934400kB inactive_anon:931748kB active_file:48kB inactive_file:172kB unevictable:0kB writepending:20kB present:2080616kB managed:2014776kB mlocked:0kB pagetables:9588kB bounce:0kB free_pcp:1168kB local_pcp:1168kB free_cma:0kB
+Mar 13 22:16:17 localhost kernel: [11342490.448358] lowmem_reserve[]: 0 0 0 0 0
+Mar 13 22:16:17 localhost kernel: [11342490.448927] Node 0 DMA: 11*4kB (UE) 11*8kB (UE) 9*16kB (UE) 4*32kB (UE) 6*64kB (UME) 5*128kB (UM) 4*256kB (UME) 1*512kB (E) 1*1024kB (E) 0*2048kB 1*4096kB (M) = 8084kB
+Mar 13 22:16:17 localhost kernel: [11342490.451003] Node 0 DMA32: 729*4kB (UME) 286*8kB (UME) 440*16kB (UME) 171*32kB (UME) 113*64kB (UME) 68*128kB (UME) 15*256kB (UE) 8*512kB (M) 5*1024kB (M) 0*2048kB 0*4096kB = 46708kB
+Mar 13 22:16:17 localhost kernel: [11342490.453205] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+Mar 13 22:16:17 localhost kernel: [11342490.454448] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+Mar 13 22:16:17 localhost kernel: [11342490.455637] 7114 total pagecache pages
+Mar 13 22:16:17 localhost kernel: [11342490.456189] 7067 pages in swap cache
+Mar 13 22:16:17 localhost kernel: [11342490.456731] Swap cache stats: add 11126769, delete 11119702, find 36735342/38154285
+Mar 13 22:16:17 localhost kernel: [11342490.457850] Free swap  = 0kB
+Mar 13 22:16:17 localhost kernel: [11342490.458283] Total swap = 524284kB
+Mar 13 22:16:17 localhost kernel: [11342490.458798] 524152 pages RAM
+Mar 13 22:16:17 localhost kernel: [11342490.459202] 0 pages HighMem/MovableOnly
+Mar 13 22:16:17 localhost kernel: [11342490.459771] 16481 pages reserved
+Mar 13 22:16:17 localhost kernel: [11342490.460252] 0 pages hwpoisoned
+Mar 13 22:16:17 localhost kernel: [11342490.460705] Tasks state (memory values in pages):
+Mar 13 22:16:17 localhost kernel: [11342490.461371] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+Mar 13 22:16:17 localhost kernel: [11342490.462557] [    203]     0   203    58306      150   466944      175          -250 systemd-journal
+Mar 13 22:16:17 localhost kernel: [11342490.463821] [    232]     0   232     5366       17    65536      223         -1000 systemd-udevd
+Mar 13 22:16:17 localhost kernel: [11342490.465056] [    360]     0   360     2083        2    53248      964             0 haveged
+Mar 13 22:16:17 localhost kernel: [11342490.466218] [    439]     0   439     1687       24    49152       41             0 cron
+Mar 13 22:16:17 localhost kernel: [11342490.467327] [    440]   103   440     2100       74    53248       93          -900 dbus-daemon
+Mar 13 22:16:17 localhost kernel: [11342490.468515] [    442]     0   442    55200      260    77824      649             0 rsyslogd
+Mar 13 22:16:17 localhost kernel: [11342490.469723] [    445]     0   445     3461       39    65536      173             0 systemd-logind
+Mar 13 22:16:17 localhost kernel: [11342490.470946] [    451]     0   451     2543        0    61440      169             0 login
+Mar 13 22:16:17 localhost kernel: [11342490.472092] [    452]     0   452     3339       47    69632      199         -1000 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.473232] [    496]     0   496     3762        0    61440      282             0 systemd
+Mar 13 22:16:17 localhost kernel: [11342490.474384] [    497]     0   497    25300       32    86016      584             0 (sd-pam)
+Mar 13 22:16:17 localhost kernel: [11342490.475541] [  12527]     0 12527     2021        1    53248      357             0 bash
+Mar 13 22:16:17 localhost kernel: [11342490.476693] [  25691]     0 25691     2511        0    57344      148             0 su
+Mar 13 22:16:17 localhost kernel: [11342490.477784] [  25692]  1000 25692     2021        1    49152      371             0 bash
+Mar 13 22:16:17 localhost kernel: [11342490.478913] [1456828]  1000 1456828     1715        2    53248       65             0 screen
+Mar 13 22:16:17 localhost kernel: [11342490.480067] [1456829]  1000 1456829     1787       14    53248      153             0 screen
+Mar 13 22:16:17 localhost kernel: [11342490.481246] [1456830]  1000 1456830      621        0    40960       19             0 run.sh
+Mar 13 22:16:17 localhost kernel: [11342490.482405] [1456832]  1000 1456832   952372   364010  4317184   126724             0 java
+Mar 13 22:16:17 localhost kernel: [11342490.483551] [1456934]     0 1456934     1462       12    53248       16             0 agetty
+Mar 13 22:16:17 localhost kernel: [11342490.484695] [1746876]     0 1746876     7673     3804   102400        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.485828] [1746877]     0 1746877     7673     3440   102400        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.486951] [1746878]     0 1746878     7673     3439    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.488092] [1746879]     0 1746879     7673     3654    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.489288] [1746880]     0 1746880     3570      293    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.490413] [1746881]     0 1746881     7673     3507    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.491554] [1746882]     0 1746882     7673     3506    90112        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.492675] [1746883]     0 1746883     3570      293    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.493794] [1746884]     0 1746884     3570      293    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.494935] [1746885]     0 1746885     7673     2846    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.496036] [1746886]     0 1746886     7673     3704    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.497154] [1746887]     0 1746887     7673     3375    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.498286] [1746888]     0 1746888     7673     2117    90112        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.499458] [1746889]     0 1746889     7673     3045   102400        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.500563] [1746890]     0 1746890     7673     4066   102400        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.501689] [1746891]     0 1746891     7673     4017   102400        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.502824] [1746892]     0 1746892     7673     3572    90112        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.503955] [1746893]     0 1746893     7673     2979    86016        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.505086] [1746894]     0 1746894     3570      293    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.506216] [1746895]     0 1746895     7673     3322    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.507350] [1746896]     0 1746896     7673     3852    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.508463] [1746897]     0 1746897     7673     2978    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.509624] [1746898]     0 1746898     7673     4084    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.510736] [1746899]     0 1746899     7673     4331    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.511868] [1746900]     0 1746900     7673     3918    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.512996] [1746901]     0 1746901     7673     2714    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.514117] [1746902]     0 1746902     7673     3440    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.515250] [1746903]     0 1746903     7673     4377    94208        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.516361] [1746904]     0 1746904     7673     3654    98304        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.517461] [1746905]     0 1746905     7673     3767   102400        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.518578] [1746906]   104 1746906     3339      238    69632        3             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.519699] [1746907]   104 1746907     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.520816] [1746908]   104 1746908     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.521943] [1746909]   104 1746909     3339      240    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.523031] [1746910]   104 1746910     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.524149] [1746911]   104 1746911     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.525244] [1746912]   104 1746912     3339      242    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.526375] [1746913]   104 1746913     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.527499] [1746914]   104 1746914     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.528656] [1746915]   104 1746915     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.529815] [1746916]   104 1746916     3339      240    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.531137] [1746917]   104 1746917     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.532228] [1746918]   104 1746918     3339      241    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.533385] [1746919]   104 1746919     3339      240    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.534526] [1746920]   104 1746920     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.535828] [1746921]   104 1746921     3339      241    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.537154] [1746922]   104 1746922     3339      241    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.538281] [1746923]   104 1746923     3339      241    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.539456] [1746924]   104 1746924     3339      241    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.540574] [1746925]   104 1746925     3339      241    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.541700] [1746926]   104 1746926     3339      240    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.543074] [1746927]   104 1746927     3339      241    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.544183] [1746928]   104 1746928     3339      241    69632        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.545477] [1746929]   104 1746929     3339      241    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.546597] [1746930]   104 1746930     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.547731] [1746931]   104 1746931     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.548869] [1746932]   104 1746932     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.550191] [1746933]   104 1746933     3339      240    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.551326] [1746934]   104 1746934     3339      240    65536        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.552461] [1746935]   104 1746935     3339      241    61440        0             0 sshd
+Mar 13 22:16:17 localhost kernel: [11342490.553619] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-0.slice/session-34.scope,task=java,pid=1456832,uid=1000
+Mar 13 22:16:17 localhost kernel: [11342490.555840] Out of memory: Killed process 1456832 (java) total-vm:3809488kB, anon-rss:1456040kB, file-rss:0kB, shmem-rss:0kB, UID:1000 pgtables:4216kB oom_score_adj:0

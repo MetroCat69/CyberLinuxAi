@@ -1,0 +1,416 @@
+Jun 11 00:10:27 localhost rsyslogd: ?[origin software="rsyslogd" swVersion="8.2102.0" x-pid="442" x-info="https://www.rsyslog.com"] rsyslogd was HUPed
+Jun 13 19:05:01 localhost kernel: [    0.000000] Linux version 5.10.0-19-amd64 (debian-kernel@lists.debian.org) (gcc-10 (Debian 10.2.1-6) 10.2.1 20210110, GNU ld (GNU Binutils for Debian) 2.35.2) #1 SMP Debian 5.10.149-2 (2022-10-21)
+Jun 13 19:05:01 localhost kernel: [    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-5.10.0-19-amd64 root=/dev/sda ro console=ttyS0,19200n8 net.ifnames=0 scsi_mod.scan=sync
+Jun 13 19:05:01 localhost kernel: [    0.000000] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+Jun 13 19:05:01 localhost kernel: [    0.000000] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+Jun 13 19:05:01 localhost kernel: [    0.000000] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+Jun 13 19:05:01 localhost kernel: [    0.000000] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+Jun 13 19:05:01 localhost kernel: [    0.000000] x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'compacted' format.
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-provided physical RAM map:
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffd9fff] usable
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x000000007ffda000-0x000000007fffffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x00000000b0000000-0x00000000bfffffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x00000000fed1c000-0x00000000fed1ffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+Jun 13 19:05:01 localhost kernel: [    0.000000] NX (Execute Disable) protection: active
+Jun 13 19:05:01 localhost kernel: [    0.000000] SMBIOS 2.8 present.
+Jun 13 19:05:01 localhost kernel: [    0.000000] DMI: Linode Compute Instance/Standard PC (Q35 + ICH9, 2009), BIOS Not Specified 
+Jun 13 19:05:01 localhost kernel: [    0.000000] Hypervisor detected: KVM
+Jun 13 19:05:01 localhost kernel: [    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+Jun 13 19:05:01 localhost kernel: [    0.000000] kvm-clock: cpu 0, msr 54cf3001, primary cpu clock
+Jun 13 19:05:01 localhost kernel: [    0.000000] kvm-clock: using sched offset of 6908705243 cycles
+Jun 13 19:05:01 localhost kernel: [    0.000003] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+Jun 13 19:05:01 localhost kernel: [    0.000005] tsc: Detected 2299.998 MHz processor
+Jun 13 19:05:01 localhost kernel: [    0.001421] last_pfn = 0x7ffda max_arch_pfn = 0x400000000
+Jun 13 19:05:01 localhost kernel: [    0.001483] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+Jun 13 19:05:01 localhost kernel: [    0.004646] found SMP MP-table at [mem 0x000f5b90-0x000f5b9f]
+Jun 13 19:05:01 localhost kernel: [    0.004868] Using GB pages for direct mapping
+Jun 13 19:05:01 localhost kernel: [    0.005015] RAMDISK: [mem 0x348a5000-0x36449fff]
+Jun 13 19:05:01 localhost kernel: [    0.005026] ACPI: Early table checksum verification disabled
+Jun 13 19:05:01 localhost kernel: [    0.005032] ACPI: RSDP 0x00000000000F5980 000014 (v00 BOCHS )
+Jun 13 19:05:01 localhost kernel: [    0.005039] ACPI: RSDT 0x000000007FFE22A8 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005045] ACPI: FACP 0x000000007FFE20A0 0000F4 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005051] ACPI: DSDT 0x000000007FFE0040 002060 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005054] ACPI: FACS 0x000000007FFE0000 000040
+Jun 13 19:05:01 localhost kernel: [    0.005057] ACPI: APIC 0x000000007FFE2194 000078 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005060] ACPI: HPET 0x000000007FFE220C 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005062] ACPI: MCFG 0x000000007FFE2244 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005065] ACPI: WAET 0x000000007FFE2280 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+Jun 13 19:05:01 localhost kernel: [    0.005069] ACPI: Reserving FACP table memory at [mem 0x7ffe20a0-0x7ffe2193]
+Jun 13 19:05:01 localhost kernel: [    0.005070] ACPI: Reserving DSDT table memory at [mem 0x7ffe0040-0x7ffe209f]
+Jun 13 19:05:01 localhost kernel: [    0.005071] ACPI: Reserving FACS table memory at [mem 0x7ffe0000-0x7ffe003f]
+Jun 13 19:05:01 localhost kernel: [    0.005072] ACPI: Reserving APIC table memory at [mem 0x7ffe2194-0x7ffe220b]
+Jun 13 19:05:01 localhost kernel: [    0.005073] ACPI: Reserving HPET table memory at [mem 0x7ffe220c-0x7ffe2243]
+Jun 13 19:05:01 localhost kernel: [    0.005074] ACPI: Reserving MCFG table memory at [mem 0x7ffe2244-0x7ffe227f]
+Jun 13 19:05:01 localhost kernel: [    0.005075] ACPI: Reserving WAET table memory at [mem 0x7ffe2280-0x7ffe22a7]
+Jun 13 19:05:01 localhost kernel: [    0.005385] No NUMA configuration found
+Jun 13 19:05:01 localhost kernel: [    0.005386] Faking a node at [mem 0x0000000000000000-0x000000007ffd9fff]
+Jun 13 19:05:01 localhost kernel: [    0.005396] NODE_DATA(0) allocated [mem 0x7ffb0000-0x7ffd9fff]
+Jun 13 19:05:01 localhost kernel: [    0.005747] Zone ranges:
+Jun 13 19:05:01 localhost kernel: [    0.005749]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+Jun 13 19:05:01 localhost kernel: [    0.005756]   DMA32    [mem 0x0000000001000000-0x000000007ffd9fff]
+Jun 13 19:05:01 localhost kernel: [    0.005758]   Normal   empty
+Jun 13 19:05:01 localhost kernel: [    0.005760]   Device   empty
+Jun 13 19:05:01 localhost kernel: [    0.005761] Movable zone start for each node
+Jun 13 19:05:01 localhost kernel: [    0.005764] Early memory node ranges
+Jun 13 19:05:01 localhost kernel: [    0.005766]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+Jun 13 19:05:01 localhost kernel: [    0.005767]   node   0: [mem 0x0000000000100000-0x000000007ffd9fff]
+Jun 13 19:05:01 localhost kernel: [    0.005769] Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffd9fff]
+Jun 13 19:05:01 localhost kernel: [    0.005782] On node 0, zone DMA: 1 pages in unavailable ranges
+Jun 13 19:05:01 localhost kernel: [    0.005820] On node 0, zone DMA: 97 pages in unavailable ranges
+Jun 13 19:05:01 localhost kernel: [    0.006382] On node 0, zone DMA32: 38 pages in unavailable ranges
+Jun 13 19:05:01 localhost kernel: [    0.006783] ACPI: PM-Timer IO Port: 0x608
+Jun 13 19:05:01 localhost kernel: [    0.006791] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+Jun 13 19:05:01 localhost kernel: [    0.006823] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+Jun 13 19:05:01 localhost kernel: [    0.006825] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+Jun 13 19:05:01 localhost kernel: [    0.006827] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+Jun 13 19:05:01 localhost kernel: [    0.006828] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+Jun 13 19:05:01 localhost kernel: [    0.006830] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+Jun 13 19:05:01 localhost kernel: [    0.006831] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+Jun 13 19:05:01 localhost kernel: [    0.006837] Using ACPI (MADT) for SMP configuration information
+Jun 13 19:05:01 localhost kernel: [    0.006839] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+Jun 13 19:05:01 localhost kernel: [    0.006842] TSC deadline timer available
+Jun 13 19:05:01 localhost kernel: [    0.006846] smpboot: Allowing 1 CPUs, 0 hotplug CPUs
+Jun 13 19:05:01 localhost kernel: [    0.006856] kvm-guest: KVM setup pv remote TLB flush
+Jun 13 19:05:01 localhost kernel: [    0.006866] kvm-guest: setup PV sched yield
+Jun 13 19:05:01 localhost kernel: [    0.006911] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+Jun 13 19:05:01 localhost kernel: [    0.006913] PM: hibernation: Registered nosave memory: [mem 0x0009f000-0x0009ffff]
+Jun 13 19:05:01 localhost kernel: [    0.006914] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000effff]
+Jun 13 19:05:01 localhost kernel: [    0.006915] PM: hibernation: Registered nosave memory: [mem 0x000f0000-0x000fffff]
+Jun 13 19:05:01 localhost kernel: [    0.006917] [mem 0xc0000000-0xfed1bfff] available for PCI devices
+Jun 13 19:05:01 localhost kernel: [    0.006919] Booting paravirtualized kernel on KVM
+Jun 13 19:05:01 localhost kernel: [    0.006922] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+Jun 13 19:05:01 localhost kernel: [    0.010863] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:1 nr_cpu_ids:1 nr_node_ids:1
+Jun 13 19:05:01 localhost kernel: [    0.018771] percpu: Embedded 58 pages/cpu s200664 r8192 d28712 u2097152
+Jun 13 19:05:01 localhost kernel: [    0.018813] kvm-guest: KVM setup async PF for cpu 0
+Jun 13 19:05:01 localhost kernel: [    0.018818] kvm-guest: stealtime: cpu 0, msr 7dc1c500
+Jun 13 19:05:01 localhost kernel: [    0.018822] kvm-guest: PV spinlocks disabled, single CPU
+Jun 13 19:05:01 localhost kernel: [    0.018831] Built 1 zonelists, mobility grouping on.  Total pages: 515939
+Jun 13 19:05:01 localhost kernel: [    0.018832] Policy zone: DMA32
+Jun 13 19:05:01 localhost kernel: [    0.018835] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-5.10.0-19-amd64 root=/dev/sda ro console=ttyS0,19200n8 net.ifnames=0 scsi_mod.scan=sync
+Jun 13 19:05:01 localhost kernel: [    0.019201] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.019288] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.019315] mem auto-init: stack:off, heap alloc:on, heap free:off
+Jun 13 19:05:01 localhost kernel: [    0.021413] Memory: 261408K/2096608K available (12295K kernel code, 2536K rwdata, 7584K rodata, 2648K init, 3444K bss, 99568K reserved, 0K cma-reserved)
+Jun 13 19:05:01 localhost kernel: [    0.022020] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+Jun 13 19:05:01 localhost kernel: [    0.022057] ftrace: allocating 36480 entries in 143 pages
+Jun 13 19:05:01 localhost kernel: [    0.039250] ftrace: allocated 143 pages with 5 groups
+Jun 13 19:05:01 localhost kernel: [    0.039573] rcu: Hierarchical RCU implementation.
+Jun 13 19:05:01 localhost kernel: [    0.039575] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=1.
+Jun 13 19:05:01 localhost kernel: [    0.039576] 	Rude variant of Tasks RCU enabled.
+Jun 13 19:05:01 localhost kernel: [    0.039577] 	Tracing variant of Tasks RCU enabled.
+Jun 13 19:05:01 localhost kernel: [    0.039579] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+Jun 13 19:05:01 localhost kernel: [    0.039580] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1
+Jun 13 19:05:01 localhost kernel: [    0.044139] NR_IRQS: 524544, nr_irqs: 256, preallocated irqs: 16
+Jun 13 19:05:01 localhost kernel: [    0.044419] random: crng init done
+Jun 13 19:05:01 localhost kernel: [    0.060409] Console: colour VGA+ 80x25
+Jun 13 19:05:01 localhost kernel: [    0.163174] printk: console [ttyS0] enabled
+Jun 13 19:05:01 localhost kernel: [    0.163792] ACPI: Core revision 20200925
+Jun 13 19:05:01 localhost kernel: [    0.164649] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+Jun 13 19:05:01 localhost kernel: [    0.166008] APIC: Switch to symmetric I/O mode setup
+Jun 13 19:05:01 localhost kernel: [    0.167161] x2apic enabled
+Jun 13 19:05:01 localhost kernel: [    0.167683] Switched APIC routing to physical x2apic.
+Jun 13 19:05:01 localhost kernel: [    0.168443] kvm-guest: setup PV IPIs
+Jun 13 19:05:01 localhost kernel: [    0.170538] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+Jun 13 19:05:01 localhost kernel: [    0.171590] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x212733415c7, max_idle_ns: 440795236380 ns
+Jun 13 19:05:01 localhost kernel: [    0.173242] Calibrating delay loop (skipped) preset value.. 4599.99 BogoMIPS (lpj=9199992)
+Jun 13 19:05:01 localhost kernel: [    0.177244] pid_max: default: 32768 minimum: 301
+Jun 13 19:05:01 localhost kernel: [    0.177950] LSM: Security Framework initializing
+Jun 13 19:05:01 localhost kernel: [    0.178638] Yama: disabled by default; enable with sysctl kernel.yama.*
+Jun 13 19:05:01 localhost kernel: [    0.179602] AppArmor: AppArmor initialized
+Jun 13 19:05:01 localhost kernel: [    0.180215] TOMOYO Linux initialized
+Jun 13 19:05:01 localhost kernel: [    0.181271] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.182246] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.183558] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+Jun 13 19:05:01 localhost kernel: [    0.184640] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+Jun 13 19:05:01 localhost kernel: [    0.185242] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+Jun 13 19:05:01 localhost kernel: [    0.186191] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+Jun 13 19:05:01 localhost kernel: [    0.187305] Spectre V2 : Mitigation: Retpolines
+Jun 13 19:05:01 localhost kernel: [    0.187928] Spectre V2 : Spectre v2 / SpectreRSB mitigation: Filling RSB on context switch
+Jun 13 19:05:01 localhost kernel: [    0.189241] Spectre V2 : Spectre v2 / SpectreRSB : Filling RSB on VMEXIT
+Jun 13 19:05:01 localhost kernel: [    0.190200] Spectre V2 : Enabling Speculation Barrier for firmware calls
+Jun 13 19:05:01 localhost kernel: [    0.191130] RETBleed: Mitigation: untrained return thunk
+Jun 13 19:05:01 localhost kernel: [    0.191899] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+Jun 13 19:05:01 localhost kernel: [    0.193241] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl and seccomp
+Jun 13 19:05:01 localhost kernel: [    0.202313] Freeing SMP alternatives memory: 32K
+Jun 13 19:05:01 localhost kernel: [    0.204418] smpboot: CPU0: AMD EPYC 7642 48-Core Processor (family: 0x17, model: 0x31, stepping: 0x0)
+Jun 13 19:05:01 localhost kernel: [    0.205238] Performance Events: Fam17h+ core perfctr, AMD PMU driver.
+Jun 13 19:05:01 localhost kernel: [    0.205238] ... version:                0
+Jun 13 19:05:01 localhost kernel: [    0.205238] ... bit width:              48
+Jun 13 19:05:01 localhost kernel: [    0.205238] ... generic registers:      6
+Jun 13 19:05:01 localhost kernel: [    0.205243] ... value mask:             0000ffffffffffff
+Jun 13 19:05:01 localhost kernel: [    0.205991] ... max period:             00007fffffffffff
+Jun 13 19:05:01 localhost kernel: [    0.206786] ... fixed-purpose events:   0
+Jun 13 19:05:01 localhost kernel: [    0.207324] ... event mask:             000000000000003f
+Jun 13 19:05:01 localhost kernel: [    0.208101] rcu: Hierarchical SRCU implementation.
+Jun 13 19:05:01 localhost kernel: [    0.209176] smp: Bringing up secondary CPUs ...
+Jun 13 19:05:01 localhost kernel: [    0.209256] smp: Brought up 1 node, 1 CPU
+Jun 13 19:05:01 localhost kernel: [    0.209759] smpboot: Max logical packages: 1
+Jun 13 19:05:01 localhost kernel: [    0.210329] smpboot: Total of 1 processors activated (4599.99 BogoMIPS)
+Jun 13 19:05:01 localhost kernel: [    0.216388] node 0 deferred pages initialised in 4ms
+Jun 13 19:05:01 localhost kernel: [    0.217343] devtmpfs: initialized
+Jun 13 19:05:01 localhost kernel: [    0.217808] x86/mm: Memory block size: 128MB
+Jun 13 19:05:01 localhost kernel: [    0.218676] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+Jun 13 19:05:01 localhost kernel: [    0.219994] futex hash table entries: 256 (order: 2, 16384 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.220996] pinctrl core: initialized pinctrl subsystem
+Jun 13 19:05:01 localhost kernel: [    0.221493] NET: Registered protocol family 16
+Jun 13 19:05:01 localhost kernel: [    0.222205] audit: initializing netlink subsys (disabled)
+Jun 13 19:05:01 localhost kernel: [    0.222992] thermal_sys: Registered thermal governor 'fair_share'
+Jun 13 19:05:01 localhost kernel: [    0.222993] thermal_sys: Registered thermal governor 'bang_bang'
+Jun 13 19:05:01 localhost kernel: [    0.223777] thermal_sys: Registered thermal governor 'step_wise'
+Jun 13 19:05:01 localhost kernel: [    0.224588] thermal_sys: Registered thermal governor 'user_space'
+Jun 13 19:05:01 localhost kernel: [    0.225263] audit: type=2000 audit(1686683099.263:1): state=initialized audit_enabled=0 res=1
+Jun 13 19:05:01 localhost kernel: [    0.227257] thermal_sys: Registered thermal governor 'power_allocator'
+Jun 13 19:05:01 localhost kernel: [    0.227262] cpuidle: using governor ladder
+Jun 13 19:05:01 localhost kernel: [    0.228755] cpuidle: using governor menu
+Jun 13 19:05:01 localhost kernel: [    0.229875] ACPI: bus type PCI registered
+Jun 13 19:05:01 localhost kernel: [    0.230394] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+Jun 13 19:05:01 localhost kernel: [    0.231385] PCI: MMCONFIG for domain 0000 [bus 00-ff] at [mem 0xb0000000-0xbfffffff] (base 0xb0000000)
+Jun 13 19:05:01 localhost kernel: [    0.232698] PCI: MMCONFIG at [mem 0xb0000000-0xbfffffff] reserved in E820
+Jun 13 19:05:01 localhost kernel: [    0.233260] PCI: Using configuration type 1 for base access
+Jun 13 19:05:01 localhost kernel: [    0.234690] Kprobes globally optimized
+Jun 13 19:05:01 localhost kernel: [    0.235297] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+Jun 13 19:05:01 localhost kernel: [    0.236232] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+Jun 13 19:05:01 localhost kernel: [    0.344976] ACPI: Added _OSI(Module Device)
+Jun 13 19:05:01 localhost kernel: [    0.345245] ACPI: Added _OSI(Processor Device)
+Jun 13 19:05:01 localhost kernel: [    0.345925] ACPI: Added _OSI(3.0 _SCP Extensions)
+Jun 13 19:05:01 localhost kernel: [    0.346577] ACPI: Added _OSI(Processor Aggregator Device)
+Jun 13 19:05:01 localhost kernel: [    0.347278] ACPI: Added _OSI(Linux-Dell-Video)
+Jun 13 19:05:01 localhost kernel: [    0.347806] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+Jun 13 19:05:01 localhost kernel: [    0.348475] ACPI: Added _OSI(Linux-HPI-Hybrid-Graphics)
+Jun 13 19:05:01 localhost kernel: [    0.350352] ACPI: 1 ACPI AML tables successfully acquired and loaded
+Jun 13 19:05:01 localhost kernel: [    0.352474] ACPI: Interpreter enabled
+Jun 13 19:05:01 localhost kernel: [    0.353007] ACPI: (supports S0 S3 S4 S5)
+Jun 13 19:05:01 localhost kernel: [    0.353248] ACPI: Using IOAPIC for interrupt routing
+Jun 13 19:05:01 localhost kernel: [    0.354046] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+Jun 13 19:05:01 localhost kernel: [    0.355705] ACPI: Enabled 2 GPEs in block 00 to 3F
+Jun 13 19:05:01 localhost kernel: [    0.357853] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+Jun 13 19:05:01 localhost kernel: [    0.358817] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI HPX-Type3]
+Jun 13 19:05:01 localhost kernel: [    0.360251] acpi PNP0A08:00: _OSC: platform does not support [PCIeHotplug LTR]
+Jun 13 19:05:01 localhost kernel: [    0.361304] acpi PNP0A08:00: _OSC: OS now controls [SHPCHotplug PME AER PCIeCapability]
+Jun 13 19:05:01 localhost kernel: [    0.362607] PCI host bridge to bus 0000:00
+Jun 13 19:05:01 localhost kernel: [    0.363283] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+Jun 13 19:05:01 localhost kernel: [    0.364414] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+Jun 13 19:05:01 localhost kernel: [    0.365247] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+Jun 13 19:05:01 localhost kernel: [    0.366370] pci_bus 0000:00: root bus resource [mem 0x80000000-0xafffffff window]
+Jun 13 19:05:01 localhost kernel: [    0.367449] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]
+Jun 13 19:05:01 localhost kernel: [    0.368645] pci_bus 0000:00: root bus resource [mem 0x100000000-0x8ffffffff window]
+Jun 13 19:05:01 localhost kernel: [    0.369245] pci_bus 0000:00: root bus resource [bus 00-ff]
+Jun 13 19:05:01 localhost kernel: [    0.370136] pci 0000:00:00.0: [8086:29c0] type 00 class 0x060000
+Jun 13 19:05:01 localhost kernel: [    0.371424] pci 0000:00:01.0: [1234:1111] type 00 class 0x030000
+Jun 13 19:05:01 localhost kernel: [    0.373715] pci 0000:00:01.0: reg 0x10: [mem 0xfd000000-0xfdffffff pref]
+Jun 13 19:05:01 localhost kernel: [    0.376449] pci 0000:00:01.0: reg 0x18: [mem 0xfebd0000-0xfebd0fff]
+Jun 13 19:05:01 localhost kernel: [    0.381253] pci 0000:00:01.0: reg 0x30: [mem 0xfebc0000-0xfebcffff pref]
+Jun 13 19:05:01 localhost kernel: [    0.382866] pci 0000:00:02.0: [1af4:1004] type 00 class 0x010000
+Jun 13 19:05:01 localhost kernel: [    0.385244] pci 0000:00:02.0: reg 0x10: [io  0xc000-0xc03f]
+Jun 13 19:05:01 localhost kernel: [    0.387700] pci 0000:00:02.0: reg 0x14: [mem 0xfebd1000-0xfebd1fff]
+Jun 13 19:05:01 localhost kernel: [    0.393247] pci 0000:00:02.0: reg 0x20: [mem 0xfe000000-0xfe003fff 64bit pref]
+Jun 13 19:05:01 localhost kernel: [    0.396361] pci 0000:00:03.0: [1af4:1004] type 00 class 0x010000
+Jun 13 19:05:01 localhost kernel: [    0.398580] pci 0000:00:03.0: reg 0x10: [io  0xc040-0xc07f]
+Jun 13 19:05:01 localhost kernel: [    0.400782] pci 0000:00:03.0: reg 0x14: [mem 0xfebd2000-0xfebd2fff]
+Jun 13 19:05:01 localhost kernel: [    0.404922] pci 0000:00:03.0: reg 0x20: [mem 0xfe004000-0xfe007fff 64bit pref]
+Jun 13 19:05:01 localhost kernel: [    0.407153] pci 0000:00:04.0: [1af4:1000] type 00 class 0x020000
+Jun 13 19:05:01 localhost kernel: [    0.408915] pci 0000:00:04.0: reg 0x10: [io  0xc080-0xc0bf]
+Jun 13 19:05:01 localhost kernel: [    0.410195] pci 0000:00:04.0: reg 0x14: [mem 0xfebd3000-0xfebd3fff]
+Jun 13 19:05:01 localhost kernel: [    0.413244] pci 0000:00:04.0: reg 0x20: [mem 0xfe008000-0xfe00bfff 64bit pref]
+Jun 13 19:05:01 localhost kernel: [    0.415324] pci 0000:00:04.0: reg 0x30: [mem 0xfeb80000-0xfebbffff pref]
+Jun 13 19:05:01 localhost kernel: [    0.417206] pci 0000:00:1f.0: [8086:2918] type 00 class 0x060100
+Jun 13 19:05:01 localhost kernel: [    0.417763] pci 0000:00:1f.0: quirk: [io  0x0600-0x067f] claimed by ICH6 ACPI/GPIO/TCO
+Jun 13 19:05:01 localhost kernel: [    0.419980] pci 0000:00:1f.2: [8086:2922] type 00 class 0x010601
+Jun 13 19:05:01 localhost kernel: [    0.424104] pci 0000:00:1f.2: reg 0x20: [io  0xc100-0xc11f]
+Jun 13 19:05:01 localhost kernel: [    0.425244] pci 0000:00:1f.2: reg 0x24: [mem 0xfebd4000-0xfebd4fff]
+Jun 13 19:05:01 localhost kernel: [    0.427095] pci 0000:00:1f.3: [8086:2930] type 00 class 0x0c0500
+Jun 13 19:05:01 localhost kernel: [    0.430677] pci 0000:00:1f.3: reg 0x20: [io  0x0700-0x073f]
+Jun 13 19:05:01 localhost kernel: [    0.432545] ACPI: PCI Interrupt Link [LNKA] (IRQs 5 *10 11)
+Jun 13 19:05:01 localhost kernel: [    0.433316] ACPI: PCI Interrupt Link [LNKB] (IRQs 5 *10 11)
+Jun 13 19:05:01 localhost kernel: [    0.434271] ACPI: PCI Interrupt Link [LNKC] (IRQs 5 10 *11)
+Jun 13 19:05:01 localhost kernel: [    0.435197] ACPI: PCI Interrupt Link [LNKD] (IRQs 5 10 *11)
+Jun 13 19:05:01 localhost kernel: [    0.436032] ACPI: PCI Interrupt Link [LNKE] (IRQs 5 *10 11)
+Jun 13 19:05:01 localhost kernel: [    0.436785] ACPI: PCI Interrupt Link [LNKF] (IRQs 5 *10 11)
+Jun 13 19:05:01 localhost kernel: [    0.437314] ACPI: PCI Interrupt Link [LNKG] (IRQs 5 10 *11)
+Jun 13 19:05:01 localhost kernel: [    0.438087] ACPI: PCI Interrupt Link [LNKH] (IRQs 5 10 *11)
+Jun 13 19:05:01 localhost kernel: [    0.438835] ACPI: PCI Interrupt Link [GSIA] (IRQs *16)
+Jun 13 19:05:01 localhost kernel: [    0.439789] ACPI: PCI Interrupt Link [GSIB] (IRQs *17)
+Jun 13 19:05:01 localhost kernel: [    0.440609] ACPI: PCI Interrupt Link [GSIC] (IRQs *18)
+Jun 13 19:05:01 localhost kernel: [    0.441255] ACPI: PCI Interrupt Link [GSID] (IRQs *19)
+Jun 13 19:05:01 localhost kernel: [    0.442055] ACPI: PCI Interrupt Link [GSIE] (IRQs *20)
+Jun 13 19:05:01 localhost kernel: [    0.442878] ACPI: PCI Interrupt Link [GSIF] (IRQs *21)
+Jun 13 19:05:01 localhost kernel: [    0.443636] ACPI: PCI Interrupt Link [GSIG] (IRQs *22)
+Jun 13 19:05:01 localhost kernel: [    0.444608] ACPI: PCI Interrupt Link [GSIH] (IRQs *23)
+Jun 13 19:05:01 localhost kernel: [    0.445397] iommu: Default domain type: Translated 
+Jun 13 19:05:01 localhost kernel: [    0.446200] pci 0000:00:01.0: vgaarb: setting as boot VGA device
+Jun 13 19:05:01 localhost kernel: [    0.447117] pci 0000:00:01.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+Jun 13 19:05:01 localhost kernel: [    0.448371] pci 0000:00:01.0: vgaarb: bridge control possible
+Jun 13 19:05:01 localhost kernel: [    0.449243] vgaarb: loaded
+Jun 13 19:05:01 localhost kernel: [    0.449695] EDAC MC: Ver: 3.0.0
+Jun 13 19:05:01 localhost kernel: [    0.450641] NetLabel: Initializing
+Jun 13 19:05:01 localhost kernel: [    0.451140] NetLabel:  domain hash size = 128
+Jun 13 19:05:01 localhost kernel: [    0.451759] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+Jun 13 19:05:01 localhost kernel: [    0.452551] NetLabel:  unlabeled traffic allowed by default
+Jun 13 19:05:01 localhost kernel: [    0.453243] PCI: Using ACPI for IRQ routing
+Jun 13 19:05:01 localhost kernel: [    0.518095] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+Jun 13 19:05:01 localhost kernel: [    0.519012] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+Jun 13 19:05:01 localhost kernel: [    0.522336] clocksource: Switched to clocksource kvm-clock
+Jun 13 19:05:01 localhost kernel: [    0.535340] VFS: Disk quotas dquot_6.6.0
+Jun 13 19:05:01 localhost kernel: [    0.536137] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+Jun 13 19:05:01 localhost kernel: [    0.537336] AppArmor: AppArmor Filesystem Enabled
+Jun 13 19:05:01 localhost kernel: [    0.537937] pnp: PnP ACPI init
+Jun 13 19:05:01 localhost kernel: [    0.538524] system 00:04: [mem 0xb0000000-0xbfffffff window] has been reserved
+Jun 13 19:05:01 localhost kernel: [    0.539641] pnp: PnP ACPI: found 5 devices
+Jun 13 19:05:01 localhost kernel: [    0.545668] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+Jun 13 19:05:01 localhost kernel: [    0.546942] NET: Registered protocol family 2
+Jun 13 19:05:01 localhost kernel: [    0.547560] IP idents hash table entries: 32768 (order: 6, 262144 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.549840] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.551358] TCP established hash table entries: 16384 (order: 5, 131072 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.552866] TCP bind hash table entries: 16384 (order: 6, 262144 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.553837] TCP: Hash tables configured (established 16384 bind 16384)
+Jun 13 19:05:01 localhost kernel: [    0.554864] UDP hash table entries: 1024 (order: 3, 32768 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.555794] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes, linear)
+Jun 13 19:05:01 localhost kernel: [    0.556793] NET: Registered protocol family 1
+Jun 13 19:05:01 localhost kernel: [    0.557422] NET: Registered protocol family 44
+Jun 13 19:05:01 localhost kernel: [    0.558130] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+Jun 13 19:05:01 localhost kernel: [    0.559232] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+Jun 13 19:05:01 localhost kernel: [    0.560093] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+Jun 13 19:05:01 localhost kernel: [    0.561023] pci_bus 0000:00: resource 7 [mem 0x80000000-0xafffffff window]
+Jun 13 19:05:01 localhost kernel: [    0.562090] pci_bus 0000:00: resource 8 [mem 0xc0000000-0xfebfffff window]
+Jun 13 19:05:01 localhost kernel: [    0.563064] pci_bus 0000:00: resource 9 [mem 0x100000000-0x8ffffffff window]
+Jun 13 19:05:01 localhost kernel: [    0.564143] pci 0000:00:01.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+Jun 13 19:05:01 localhost kernel: [    0.565418] PCI: CLS 0 bytes, default 64
+Jun 13 19:05:01 localhost kernel: [    0.566108] Trying to unpack rootfs image as initramfs...
+Jun 13 19:05:01 localhost kernel: [    1.157159] Freeing initrd memory: 28308K
+Jun 13 19:05:01 localhost kernel: [    1.157787] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x212733415c7, max_idle_ns: 440795236380 ns
+Jun 13 19:05:01 localhost kernel: [    1.159294] Initialise system trusted keyrings
+Jun 13 19:05:01 localhost kernel: [    1.159879] Key type blacklist registered
+Jun 13 19:05:01 localhost kernel: [    1.160433] workingset: timestamp_bits=36 max_order=19 bucket_order=0
+Jun 13 19:05:01 localhost kernel: [    1.162120] zbud: loaded
+Jun 13 19:05:01 localhost kernel: [    1.162605] integrity: Platform Keyring initialized
+Jun 13 19:05:01 localhost kernel: [    1.163251] Key type asymmetric registered
+Jun 13 19:05:01 localhost kernel: [    1.163793] Asymmetric key parser 'x509' registered
+Jun 13 19:05:01 localhost kernel: [    1.164450] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)
+Jun 13 19:05:01 localhost kernel: [    1.165425] io scheduler mq-deadline registered
+Jun 13 19:05:01 localhost kernel: [    1.166461] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+Jun 13 19:05:01 localhost kernel: [    1.167538] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+Jun 13 19:05:01 localhost kernel: [    1.168700] 00:02: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+Jun 13 19:05:01 localhost kernel: [    1.169963] Linux agpgart interface v0.103
+Jun 13 19:05:01 localhost kernel: [    1.170557] AMD-Vi: AMD IOMMUv2 functionality not available on this system - This is not a bug.
+Jun 13 19:05:01 localhost kernel: [    1.171701] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+Jun 13 19:05:01 localhost kernel: [    1.173316] serio: i8042 KBD port at 0x60,0x64 irq 1
+Jun 13 19:05:01 localhost kernel: [    1.173935] serio: i8042 AUX port at 0x60,0x64 irq 12
+Jun 13 19:05:01 localhost kernel: [    1.174659] mousedev: PS/2 mouse device common for all mice
+Jun 13 19:05:01 localhost kernel: [    1.175625] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input0
+Jun 13 19:05:01 localhost kernel: [    1.176959] rtc_cmos 00:03: RTC can wake from S4
+Jun 13 19:05:01 localhost kernel: [    1.177926] rtc_cmos 00:03: registered as rtc0
+Jun 13 19:05:01 localhost kernel: [    1.178864] rtc_cmos 00:03: setting system clock to 2023-06-13T19:04:59 UTC (1686683099)
+Jun 13 19:05:01 localhost kernel: [    1.180085] rtc_cmos 00:03: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+Jun 13 19:05:01 localhost kernel: [    1.181003] ledtrig-cpu: registered to indicate activity on CPUs
+Jun 13 19:05:01 localhost kernel: [    1.182058] NET: Registered protocol family 10
+Jun 13 19:05:01 localhost kernel: [    1.187230] Segment Routing with IPv6
+Jun 13 19:05:01 localhost kernel: [    1.187760] mip6: Mobile IPv6
+Jun 13 19:05:01 localhost kernel: [    1.188156] NET: Registered protocol family 17
+Jun 13 19:05:01 localhost kernel: [    1.188749] mpls_gso: MPLS GSO support
+Jun 13 19:05:01 localhost kernel: [    1.189301] IPI shorthand broadcast: enabled
+Jun 13 19:05:01 localhost kernel: [    1.189830] sched_clock: Marking stable (1064400131, 124842106)->(1204263164, -15020927)
+Jun 13 19:05:01 localhost kernel: [    1.190884] registered taskstats version 1
+Jun 13 19:05:01 localhost kernel: [    1.191387] Loading compiled-in X.509 certificates
+Jun 13 19:05:01 localhost kernel: [    1.215001] Loaded X.509 cert 'Debian Secure Boot CA: 6ccece7e4c6c0d1f6149f3dd27dfcc5cbb419ea1'
+Jun 13 19:05:01 localhost kernel: [    1.216221] Loaded X.509 cert 'Debian Secure Boot Signer 2022 - linux: 14011249c2675ea8e5148542202005810584b25f'
+Jun 13 19:05:01 localhost kernel: [    1.217621] zswap: loaded using pool lzo/zbud
+Jun 13 19:05:01 localhost kernel: [    1.218321] Key type ._fscrypt registered
+Jun 13 19:05:01 localhost kernel: [    1.218905] Key type .fscrypt registered
+Jun 13 19:05:01 localhost kernel: [    1.219450] Key type fscrypt-provisioning registered
+Jun 13 19:05:01 localhost kernel: [    1.220162] AppArmor: AppArmor sha1 policy hashing enabled
+Jun 13 19:05:01 localhost kernel: [    1.222338] Freeing unused kernel image (initmem) memory: 2648K
+Jun 13 19:05:01 localhost kernel: [    1.229256] Write protecting the kernel read-only data: 22528k
+Jun 13 19:05:01 localhost kernel: [    1.230349] Freeing unused kernel image (text/rodata gap) memory: 2040K
+Jun 13 19:05:01 localhost kernel: [    1.231316] Freeing unused kernel image (rodata/data gap) memory: 608K
+Jun 13 19:05:01 localhost kernel: [    1.280160] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+Jun 13 19:05:01 localhost kernel: [    1.280956] Run /init as init process
+Jun 13 19:05:01 localhost kernel: [    1.352083] PCI Interrupt Link [GSIG] enabled at IRQ 22
+Jun 13 19:05:01 localhost kernel: [    1.356707] lpc_ich 0000:00:1f.0: I/O space for GPIO uninitialized
+Jun 13 19:05:01 localhost kernel: [    1.359678] PCI Interrupt Link [GSIA] enabled at IRQ 16
+Jun 13 19:05:01 localhost kernel: [    1.360463] i801_smbus 0000:00:1f.3: SMBus using PCI interrupt
+Jun 13 19:05:01 localhost kernel: [    1.373766] i2c i2c-0: 1/1 memory slots populated (from DMI)
+Jun 13 19:05:01 localhost kernel: [    1.374490] i2c i2c-0: Memory type 0x07 not supported yet, not instantiating SPD
+Jun 13 19:05:01 localhost kernel: [    1.380566] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input3
+Jun 13 19:05:01 localhost kernel: [    1.382174] input: VirtualPS/2 VMware VMMouse as /devices/platform/i8042/serio1/input/input2
+Jun 13 19:05:01 localhost kernel: [    1.393114] SCSI subsystem initialized
+Jun 13 19:05:01 localhost kernel: [    1.393924] PCI Interrupt Link [GSIH] enabled at IRQ 23
+Jun 13 19:05:01 localhost kernel: [    1.395970] PCI Interrupt Link [GSIE] enabled at IRQ 20
+Jun 13 19:05:01 localhost kernel: [    1.441229] scsi host0: Virtio SCSI HBA
+Jun 13 19:05:01 localhost kernel: [    1.445663] scsi 0:0:0:0: Direct-Access     QEMU     QEMU HARDDISK    2.5+ PQ: 0 ANSI: 5
+Jun 13 19:05:01 localhost kernel: [    1.454812] ahci 0000:00:1f.2: AHCI 0001.0000 32 slots 6 ports 1.5 Gbps 0x3f impl SATA mode
+Jun 13 19:05:01 localhost kernel: [    1.456033] ahci 0000:00:1f.2: flags: 64bit ncq only 
+Jun 13 19:05:01 localhost kernel: [    1.459907] scsi host1: ahci
+Jun 13 19:05:01 localhost kernel: [    1.461549] scsi host2: ahci
+Jun 13 19:05:01 localhost kernel: [    1.462306] scsi host3: ahci
+Jun 13 19:05:01 localhost kernel: [    1.463073] scsi host4: ahci
+Jun 13 19:05:01 localhost kernel: [    1.465087] scsi host5: ahci
+Jun 13 19:05:01 localhost kernel: [    1.471556] scsi host6: ahci
+Jun 13 19:05:01 localhost kernel: [    1.471972] ata1: SATA max UDMA/133 abar m4096@0xfebd4000 port 0xfebd4100 irq 28
+Jun 13 19:05:01 localhost kernel: [    1.472901] ata2: SATA max UDMA/133 abar m4096@0xfebd4000 port 0xfebd4180 irq 28
+Jun 13 19:05:01 localhost kernel: [    1.474035] ata3: SATA max UDMA/133 abar m4096@0xfebd4000 port 0xfebd4200 irq 28
+Jun 13 19:05:01 localhost kernel: [    1.475135] ata4: SATA max UDMA/133 abar m4096@0xfebd4000 port 0xfebd4280 irq 28
+Jun 13 19:05:01 localhost kernel: [    1.476177] ata5: SATA max UDMA/133 abar m4096@0xfebd4000 port 0xfebd4300 irq 28
+Jun 13 19:05:01 localhost kernel: [    1.477284] ata6: SATA max UDMA/133 abar m4096@0xfebd4000 port 0xfebd4380 irq 28
+Jun 13 19:05:01 localhost kernel: [    1.484734] scsi host7: Virtio SCSI HBA
+Jun 13 19:05:01 localhost kernel: [    1.487175] scsi 7:0:1:2: Direct-Access     QEMU     QEMU HARDDISK    2.5+ PQ: 0 ANSI: 5
+Jun 13 19:05:01 localhost kernel: [    1.796021] ata1: SATA link down (SStatus 0 SControl 300)
+Jun 13 19:05:01 localhost kernel: [    1.799863] ata2: SATA link down (SStatus 0 SControl 300)
+Jun 13 19:05:01 localhost kernel: [    1.800761] ata3: SATA link down (SStatus 0 SControl 300)
+Jun 13 19:05:01 localhost kernel: [    1.801569] ata4: SATA link down (SStatus 0 SControl 300)
+Jun 13 19:05:01 localhost kernel: [    1.803967] ata5: SATA link down (SStatus 0 SControl 300)
+Jun 13 19:05:01 localhost kernel: [    1.804807] ata6: SATA link down (SStatus 0 SControl 300)
+Jun 13 19:05:01 localhost kernel: [    1.815848] sd 0:0:0:0: Power-on or device reset occurred
+Jun 13 19:05:01 localhost kernel: [    1.816732] sd 7:0:1:2: Power-on or device reset occurred
+Jun 13 19:05:01 localhost kernel: [    1.817762] sd 7:0:1:2: [sdb] 1048576 512-byte logical blocks: (537 MB/512 MiB)
+Jun 13 19:05:01 localhost kernel: [    1.818823] sd 0:0:0:0: [sda] 103809024 512-byte logical blocks: (53.2 GB/49.5 GiB)
+Jun 13 19:05:01 localhost kernel: [    1.819998] sd 7:0:1:2: [sdb] Write Protect is off
+Jun 13 19:05:01 localhost kernel: [    1.820687] sd 0:0:0:0: [sda] Write Protect is off
+Jun 13 19:05:01 localhost kernel: [    1.821462] sd 7:0:1:2: [sdb] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+Jun 13 19:05:01 localhost kernel: [    1.822900] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+Jun 13 19:05:01 localhost kernel: [    1.825048]  sda:
+Jun 13 19:05:01 localhost kernel: [    1.837521] sd 7:0:1:2: [sdb] Attached SCSI disk
+Jun 13 19:05:01 localhost kernel: [    1.838182] sd 0:0:0:0: [sda] Attached SCSI disk
+Jun 13 19:05:01 localhost kernel: [    1.936540]  sda:
+Jun 13 19:05:01 localhost kernel: [    1.988900] EXT4-fs (sda): mounted filesystem with ordered data mode. Opts: (null)
+Jun 13 19:05:01 localhost kernel: [    2.019129] Not activating Mandatory Access Control as /sbin/tomoyo-init does not exist.
+Jun 13 19:05:01 localhost kernel: [    2.339206] fuse: init (API version 7.32)
+Jun 13 19:05:01 localhost kernel: [    2.433257] EXT4-fs (sda): re-mounted. Opts: errors=remount-ro
+Jun 13 19:05:01 localhost kernel: [    2.684954] audit: type=1400 audit(1686683101.000:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/sbin/haveged" pid=260 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.720712] audit: type=1400 audit(1686683101.036:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/bin/man" pid=261 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.723163] audit: type=1400 audit(1686683101.036:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="man_filter" pid=261 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.730739] audit: type=1400 audit(1686683101.036:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="man_groff" pid=261 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.746521] audit: type=1400 audit(1686683101.060:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe" pid=262 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.772070] audit: type=1400 audit(1686683101.060:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe//kmod" pid=262 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.777532] audit: type=1400 audit(1686683101.096:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="lsb_release" pid=263 comm="apparmor_parser"
+Jun 13 19:05:01 localhost kernel: [    2.782645] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input4
+Jun 13 19:05:01 localhost kernel: [    2.798506] ACPI: Power Button [PWRF]
+Jun 13 19:05:01 localhost kernel: [    2.816211] iTCO_vendor_support: vendor-support=0
+Jun 13 19:05:01 localhost kernel: [    2.819758] iTCO_wdt: Intel TCO WatchDog Timer Driver v1.11
+Jun 13 19:05:01 localhost kernel: [    2.820511] iTCO_wdt: Found a ICH9 TCO device (Version=2, TCOBASE=0x0660)
+Jun 13 19:05:01 localhost kernel: [    2.837398] sd 0:0:0:0: Attached scsi generic sg0 type 0
+Jun 13 19:05:01 localhost kernel: [    2.838049] sd 7:0:1:2: Attached scsi generic sg1 type 0
+Jun 13 19:05:01 localhost kernel: [    2.853489] iTCO_wdt: initialized. heartbeat=30 sec (nowayout=0)
+Jun 13 19:05:01 localhost kernel: [    2.865081] input: PC Speaker as /devices/platform/pcspkr/input/input5
+Jun 13 19:05:01 localhost kernel: [    2.906168] cryptd: max_cpu_qlen set to 1000
+Jun 13 19:05:01 localhost kernel: [    2.954247] AVX2 version of gcm_enc/dec engaged.
+Jun 13 19:05:01 localhost kernel: [    2.954876] AES CTR mode by8 optimization enabled
+Jun 13 19:05:01 localhost kernel: [    2.956316] bochs-drm 0000:00:01.0: vgaarb: deactivate vga console
+Jun 13 19:05:01 localhost kernel: [    2.988249] Console: switching to colour dummy device 80x25
+Jun 13 19:05:01 localhost kernel: [    2.995370] [drm] Found bochs VGA, ID 0xb0c5.
+Jun 13 19:05:01 localhost kernel: [    2.995929] [drm] Framebuffer size 16384 kB @ 0xfd000000, mmio @ 0xfebd0000.
+Jun 13 19:05:01 localhost kernel: [    3.010127] [TTM] Zone  kernel: Available graphics memory: 1015338 KiB
+Jun 13 19:05:01 localhost kernel: [    3.011039] [TTM] Initializing pool allocator
+Jun 13 19:05:01 localhost kernel: [    3.011711] [TTM] Initializing DMA pool allocator
+Jun 13 19:05:01 localhost kernel: [    3.014163] Adding 524284k swap on /dev/sdb.  Priority:-2 extents:1 across:524284k SSFS
+Jun 13 19:05:01 localhost kernel: [    3.023454] [drm] Found EDID data blob.
+Jun 13 19:05:01 localhost kernel: [    3.030216] [drm] Initialized bochs-drm 1.0.0 20130925 for 0000:00:01.0 on minor 0
+Jun 13 19:05:01 localhost kernel: [    3.036191] fbcon: bochs-drmdrmfb (fb0) is primary device
+Jun 13 19:05:01 localhost kernel: [    3.146912] Console: switching to colour frame buffer device 160x50
+Jun 13 19:05:01 localhost kernel: [    3.303793] bochs-drm 0000:00:01.0: [drm] fb0: bochs-drmdrmfb frame buffer device
+Jun 13 19:05:01 localhost rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2102.0]
+Jun 13 19:05:01 localhost rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="410" x-info="https://www.rsyslog.com"] start

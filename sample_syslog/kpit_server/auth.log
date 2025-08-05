@@ -1,0 +1,261 @@
+2025-06-18T16:08:54.754139+03:00 debian sshd[4018037]: Accepted password for root from 10.100.102.4 port 46104 ssh2
+2025-06-18T16:08:54.755986+03:00 debian sshd[4018037]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T16:08:54.762139+03:00 debian systemd-logind[592]: New session 6853 of user root.
+2025-06-18T16:08:54.916751+03:00 debian sshd[4018037]: pam_env(sshd:session): deprecated reading of user environment enabled
+2025-06-18T16:09:01.363721+03:00 debian CRON[4018052]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T16:09:01.366299+03:00 debian CRON[4018052]: pam_unix(cron:session): session closed for user root
+2025-06-18T16:09:20.628507+03:00 debian sshd[4018037]: Received disconnect from 10.100.102.4 port 46104:11: disconnected by user
+2025-06-18T16:09:20.628728+03:00 debian sshd[4018037]: Disconnected from user root 10.100.102.4 port 46104
+2025-06-18T16:09:20.628849+03:00 debian sshd[4018037]: pam_unix(sshd:session): session closed for user root
+2025-06-18T16:09:20.767555+03:00 debian systemd-logind[592]: Session 6853 logged out. Waiting for processes to exit.
+2025-06-18T16:09:20.770481+03:00 debian systemd-logind[592]: Removed session 6853.
+2025-06-18T16:17:01.379995+03:00 debian CRON[4018143]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T16:17:01.384291+03:00 debian CRON[4018143]: pam_unix(cron:session): session closed for user root
+2025-06-18T16:30:01.402041+03:00 debian CRON[4018212]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T16:30:01.406041+03:00 debian CRON[4018212]: pam_unix(cron:session): session closed for user root
+2025-06-18T16:39:01.418994+03:00 debian CRON[4018259]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T16:39:01.422935+03:00 debian CRON[4018259]: pam_unix(cron:session): session closed for user root
+2025-06-18T17:09:01.452388+03:00 debian CRON[4018439]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T17:09:01.456302+03:00 debian CRON[4018439]: pam_unix(cron:session): session closed for user root
+2025-06-18T17:17:01.468716+03:00 debian CRON[4018522]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T17:17:01.472475+03:00 debian CRON[4018522]: pam_unix(cron:session): session closed for user root
+2025-06-18T17:25:36.730920+03:00 debian sshd[3980297]: Received disconnect from 10.100.102.4 port 57082:11: disconnected by user
+2025-06-18T17:25:36.737578+03:00 debian sshd[3980297]: Disconnected from user root 10.100.102.4 port 57082
+2025-06-18T17:25:36.738028+03:00 debian sshd[3980297]: pam_unix(sshd:session): session closed for user root
+2025-06-18T17:25:36.859017+03:00 debian systemd-logind[592]: Session 6851 logged out. Waiting for processes to exit.
+2025-06-18T17:25:36.860417+03:00 debian systemd-logind[592]: Removed session 6851.
+2025-06-18T17:30:01.488644+03:00 debian CRON[4018587]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T17:30:01.490853+03:00 debian CRON[4018587]: pam_unix(cron:session): session closed for user root
+2025-06-18T17:39:01.504675+03:00 debian CRON[4018631]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T17:39:01.507856+03:00 debian CRON[4018631]: pam_unix(cron:session): session closed for user root
+2025-06-18T18:09:01.537471+03:00 debian CRON[4018922]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T18:09:01.541820+03:00 debian CRON[4018922]: pam_unix(cron:session): session closed for user root
+2025-06-18T18:17:01.554131+03:00 debian CRON[4019016]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T18:17:01.557801+03:00 debian CRON[4019016]: pam_unix(cron:session): session closed for user root
+2025-06-18T18:30:01.574388+03:00 debian CRON[4019078]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T18:30:01.578367+03:00 debian CRON[4019078]: pam_unix(cron:session): session closed for user root
+2025-06-18T18:39:01.590969+03:00 debian CRON[4019123]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T18:39:01.594809+03:00 debian CRON[4019123]: pam_unix(cron:session): session closed for user root
+2025-06-18T19:09:01.623905+03:00 debian CRON[4019311]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T19:09:01.628185+03:00 debian CRON[4019311]: pam_unix(cron:session): session closed for user root
+2025-06-18T19:17:01.639992+03:00 debian CRON[4019405]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T19:17:01.643679+03:00 debian CRON[4019405]: pam_unix(cron:session): session closed for user root
+2025-06-18T19:30:01.661287+03:00 debian CRON[4019469]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T19:30:01.665313+03:00 debian CRON[4019469]: pam_unix(cron:session): session closed for user root
+2025-06-18T19:39:01.678202+03:00 debian CRON[4019513]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T19:39:01.682020+03:00 debian CRON[4019513]: pam_unix(cron:session): session closed for user root
+2025-06-18T20:09:01.710564+03:00 debian CRON[4019691]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T20:09:01.717560+03:00 debian CRON[4019691]: pam_unix(cron:session): session closed for user root
+2025-06-18T20:17:01.728873+03:00 debian CRON[4019773]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T20:17:01.732623+03:00 debian CRON[4019773]: pam_unix(cron:session): session closed for user root
+2025-06-18T20:30:01.749526+03:00 debian CRON[4019837]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T20:30:01.753114+03:00 debian CRON[4019837]: pam_unix(cron:session): session closed for user root
+2025-06-18T20:39:01.766168+03:00 debian CRON[4019881]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T20:39:01.769225+03:00 debian CRON[4019881]: pam_unix(cron:session): session closed for user root
+2025-06-18T21:09:01.798172+03:00 debian CRON[4020062]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T21:09:01.800963+03:00 debian CRON[4020062]: pam_unix(cron:session): session closed for user root
+2025-06-18T21:17:01.814768+03:00 debian CRON[4020144]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T21:17:01.818586+03:00 debian CRON[4020144]: pam_unix(cron:session): session closed for user root
+2025-06-18T21:30:01.834804+03:00 debian CRON[4020206]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T21:30:01.838616+03:00 debian CRON[4020206]: pam_unix(cron:session): session closed for user root
+2025-06-18T21:39:01.851572+03:00 debian CRON[4020250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T21:39:01.857684+03:00 debian CRON[4020250]: pam_unix(cron:session): session closed for user root
+2025-06-18T22:09:01.883544+03:00 debian CRON[4020431]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T22:09:01.887724+03:00 debian CRON[4020431]: pam_unix(cron:session): session closed for user root
+2025-06-18T22:17:01.900999+03:00 debian CRON[4020514]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T22:17:01.904727+03:00 debian CRON[4020514]: pam_unix(cron:session): session closed for user root
+2025-06-18T22:30:01.921973+03:00 debian CRON[4020576]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T22:30:01.926121+03:00 debian CRON[4020576]: pam_unix(cron:session): session closed for user root
+2025-06-18T22:39:01.939451+03:00 debian CRON[4020620]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T22:39:01.943646+03:00 debian CRON[4020620]: pam_unix(cron:session): session closed for user root
+2025-06-18T23:09:01.972729+03:00 debian CRON[4020799]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T23:09:01.980539+03:00 debian CRON[4020799]: pam_unix(cron:session): session closed for user root
+2025-06-18T23:17:01.988687+03:00 debian CRON[4020882]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T23:17:01.992414+03:00 debian CRON[4020882]: pam_unix(cron:session): session closed for user root
+2025-06-18T23:30:02.008419+03:00 debian CRON[4020945]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T23:30:02.012180+03:00 debian CRON[4020945]: pam_unix(cron:session): session closed for user root
+2025-06-18T23:39:01.028581+03:00 debian CRON[4020988]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-18T23:39:01.034475+03:00 debian CRON[4020988]: pam_unix(cron:session): session closed for user root
+2025-06-19T00:00:01.055058+03:00 debian CRON[4021129]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T00:00:01.950649+03:00 debian CRON[4021129]: pam_unix(cron:session): session closed for user root
+2025-06-19T00:09:01.966248+03:00 debian CRON[4021265]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T00:09:01.969317+03:00 debian CRON[4021265]: pam_unix(cron:session): session closed for user root
+2025-06-19T00:17:01.982660+03:00 debian CRON[4021346]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T00:17:01.986491+03:00 debian CRON[4021346]: pam_unix(cron:session): session closed for user root
+2025-06-19T00:39:02.009934+03:00 debian CRON[4021450]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T00:39:02.013729+03:00 debian CRON[4021450]: pam_unix(cron:session): session closed for user root
+2025-06-19T01:09:01.041112+03:00 debian CRON[4021632]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T01:09:01.049054+03:00 debian CRON[4021632]: pam_unix(cron:session): session closed for user root
+2025-06-19T01:17:01.055576+03:00 debian CRON[4021716]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T01:17:01.059396+03:00 debian CRON[4021716]: pam_unix(cron:session): session closed for user root
+2025-06-19T01:39:01.080023+03:00 debian CRON[4021817]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T01:39:01.084220+03:00 debian CRON[4021817]: pam_unix(cron:session): session closed for user root
+2025-06-19T02:09:01.111678+03:00 debian CRON[4021998]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T02:09:01.115884+03:00 debian CRON[4021998]: pam_unix(cron:session): session closed for user root
+2025-06-19T02:17:01.128227+03:00 debian CRON[4022080]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T02:17:01.132098+03:00 debian CRON[4022080]: pam_unix(cron:session): session closed for user root
+2025-06-19T02:39:01.155352+03:00 debian CRON[4022180]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T02:39:01.159363+03:00 debian CRON[4022180]: pam_unix(cron:session): session closed for user root
+2025-06-19T03:09:01.188313+03:00 debian CRON[4022430]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T03:09:01.192569+03:00 debian CRON[4022430]: pam_unix(cron:session): session closed for user root
+2025-06-19T03:10:01.198368+03:00 debian CRON[4022480]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T03:10:01.200581+03:00 debian CRON[4022480]: pam_unix(cron:session): session closed for user root
+2025-06-19T03:17:01.213733+03:00 debian CRON[4022515]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T03:17:01.217345+03:00 debian CRON[4022515]: pam_unix(cron:session): session closed for user root
+2025-06-19T03:39:01.241247+03:00 debian CRON[4022617]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T03:39:01.245059+03:00 debian CRON[4022617]: pam_unix(cron:session): session closed for user root
+2025-06-19T04:09:01.273925+03:00 debian CRON[4022797]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T04:09:01.277742+03:00 debian CRON[4022797]: pam_unix(cron:session): session closed for user root
+2025-06-19T04:17:01.290898+03:00 debian CRON[4022881]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T04:17:01.294981+03:00 debian CRON[4022881]: pam_unix(cron:session): session closed for user root
+2025-06-19T04:39:01.317559+03:00 debian CRON[4022989]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T04:39:01.321412+03:00 debian CRON[4022989]: pam_unix(cron:session): session closed for user root
+2025-06-19T05:09:01.350566+03:00 debian CRON[4023168]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T05:09:01.354416+03:00 debian CRON[4023168]: pam_unix(cron:session): session closed for user root
+2025-06-19T05:17:01.367532+03:00 debian CRON[4023250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T05:17:01.371376+03:00 debian CRON[4023250]: pam_unix(cron:session): session closed for user root
+2025-06-19T05:39:01.395474+03:00 debian CRON[4023351]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T05:39:01.399223+03:00 debian CRON[4023351]: pam_unix(cron:session): session closed for user root
+2025-06-19T06:09:01.428677+03:00 debian CRON[4023582]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T06:09:01.431229+03:00 debian CRON[4023582]: pam_unix(cron:session): session closed for user root
+2025-06-19T06:17:01.445108+03:00 debian CRON[4023664]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T06:17:01.448961+03:00 debian CRON[4023664]: pam_unix(cron:session): session closed for user root
+2025-06-19T06:25:01.462011+03:00 debian CRON[4023703]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T06:25:01.465917+03:00 debian CRON[4023703]: pam_unix(cron:session): session closed for user root
+2025-06-19T06:39:01.481850+03:00 debian CRON[4023768]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T06:39:01.485661+03:00 debian CRON[4023768]: pam_unix(cron:session): session closed for user root
+2025-06-19T07:09:01.513805+03:00 debian CRON[4023949]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T07:09:01.517677+03:00 debian CRON[4023949]: pam_unix(cron:session): session closed for user root
+2025-06-19T07:17:01.529856+03:00 debian CRON[4024033]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T07:17:01.533591+03:00 debian CRON[4024033]: pam_unix(cron:session): session closed for user root
+2025-06-19T07:30:01.551068+03:00 debian CRON[4024096]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T07:30:01.554929+03:00 debian CRON[4024096]: pam_unix(cron:session): session closed for user root
+2025-06-19T07:36:17.189848+03:00 debian runuser: pam_unix(runuser:session): session opened for user www-data(uid=33) by (uid=0)
+2025-06-19T07:36:17.193099+03:00 debian runuser: pam_unix(runuser:session): session closed for user www-data
+2025-06-19T07:36:17.198388+03:00 debian runuser: pam_unix(runuser:session): session opened for user www-data(uid=33) by (uid=0)
+2025-06-19T07:36:17.201614+03:00 debian runuser: pam_unix(runuser:session): session closed for user www-data
+2025-06-19T07:39:01.568293+03:00 debian CRON[4024159]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T07:39:01.570830+03:00 debian CRON[4024159]: pam_unix(cron:session): session closed for user root
+2025-06-19T08:09:01.601114+03:00 debian CRON[4024339]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T08:09:01.604938+03:00 debian CRON[4024339]: pam_unix(cron:session): session closed for user root
+2025-06-19T08:17:01.617678+03:00 debian CRON[4024421]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T08:17:01.621527+03:00 debian CRON[4024421]: pam_unix(cron:session): session closed for user root
+2025-06-19T08:30:01.637999+03:00 debian CRON[4024484]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T08:30:01.641851+03:00 debian CRON[4024484]: pam_unix(cron:session): session closed for user root
+2025-06-19T08:39:01.654673+03:00 debian CRON[4024529]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T08:39:01.658774+03:00 debian CRON[4024529]: pam_unix(cron:session): session closed for user root
+2025-06-19T09:09:01.688232+03:00 debian CRON[4024710]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T09:09:01.692134+03:00 debian CRON[4024710]: pam_unix(cron:session): session closed for user root
+2025-06-19T09:17:01.704676+03:00 debian CRON[4024792]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T09:17:01.708127+03:00 debian CRON[4024792]: pam_unix(cron:session): session closed for user root
+2025-06-19T09:30:01.725597+03:00 debian CRON[4024855]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T09:30:01.729747+03:00 debian CRON[4024855]: pam_unix(cron:session): session closed for user root
+2025-06-19T09:39:01.742856+03:00 debian CRON[4024899]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T09:39:01.745811+03:00 debian CRON[4024899]: pam_unix(cron:session): session closed for user root
+2025-06-19T10:09:01.775176+03:00 debian CRON[4025078]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T10:09:01.779194+03:00 debian CRON[4025078]: pam_unix(cron:session): session closed for user root
+2025-06-19T10:17:01.791752+03:00 debian CRON[4025161]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T10:17:01.795604+03:00 debian CRON[4025161]: pam_unix(cron:session): session closed for user root
+2025-06-19T10:30:01.812223+03:00 debian CRON[4025223]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T10:30:01.815989+03:00 debian CRON[4025223]: pam_unix(cron:session): session closed for user root
+2025-06-19T10:39:01.828743+03:00 debian CRON[4025266]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T10:39:01.832591+03:00 debian CRON[4025266]: pam_unix(cron:session): session closed for user root
+2025-06-19T11:09:01.861563+03:00 debian CRON[4025453]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T11:09:01.865342+03:00 debian CRON[4025453]: pam_unix(cron:session): session closed for user root
+2025-06-19T11:17:01.878445+03:00 debian CRON[4025536]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T11:17:01.882241+03:00 debian CRON[4025536]: pam_unix(cron:session): session closed for user root
+2025-06-19T11:30:01.899937+03:00 debian CRON[4025598]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T11:30:01.903760+03:00 debian CRON[4025598]: pam_unix(cron:session): session closed for user root
+2025-06-19T11:39:01.916280+03:00 debian CRON[4025691]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T11:39:01.918365+03:00 debian CRON[4025691]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:09:01.948152+03:00 debian CRON[4025868]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:09:01.952368+03:00 debian CRON[4025868]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:17:01.963918+03:00 debian CRON[4025950]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:17:01.967190+03:00 debian CRON[4025950]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:30:01.984268+03:00 debian CRON[4026013]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:30:01.988117+03:00 debian CRON[4026013]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:39:02.000697+03:00 debian CRON[4026057]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:39:02.004523+03:00 debian CRON[4026057]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:40:31.096070+03:00 debian sshd[4026109]: Accepted password for root from 10.100.102.19 port 42014 ssh2
+2025-06-19T12:40:31.097893+03:00 debian sshd[4026109]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:40:31.106296+03:00 debian systemd-logind[592]: New session 6934 of user root.
+2025-06-19T12:40:31.290071+03:00 debian (systemd): pam_unix(systemd-user:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:40:31.446778+03:00 debian sshd[4026109]: pam_env(sshd:session): deprecated reading of user environment enabled
+2025-06-19T12:45:01.018175+03:00 debian CRON[4026319]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:45:01.021389+03:00 debian CRON[4026319]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:46:01.029850+03:00 debian CRON[4026332]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:46:01.033169+03:00 debian CRON[4026332]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:47:01.041808+03:00 debian CRON[4026348]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:47:01.045073+03:00 debian CRON[4026348]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:48:01.054014+03:00 debian CRON[4026395]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:48:01.056993+03:00 debian CRON[4026395]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:48:21.284214+03:00 debian groupadd[4026453]: group added to /etc/group: name=tcpdump, GID=112
+2025-06-19T12:48:21.293715+03:00 debian groupadd[4026453]: group added to /etc/gshadow: name=tcpdump
+2025-06-19T12:48:21.295848+03:00 debian groupadd[4026453]: new group: name=tcpdump, GID=112
+2025-06-19T12:48:21.384778+03:00 debian useradd[4026461]: new user: name=tcpdump, UID=103, GID=112, home=/nonexistent, shell=/usr/sbin/nologin, from=/dev/pts/1
+2025-06-19T12:49:01.065788+03:00 debian CRON[4026495]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:49:01.069081+03:00 debian CRON[4026495]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:50:01.082110+03:00 debian CRON[4026505]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:50:01.090042+03:00 debian CRON[4026505]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:51:01.098686+03:00 debian CRON[4026520]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:51:01.101913+03:00 debian CRON[4026520]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:52:01.110293+03:00 debian CRON[4026529]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:52:01.113576+03:00 debian CRON[4026529]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:53:01.121735+03:00 debian CRON[4026555]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:53:01.124935+03:00 debian CRON[4026555]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:54:01.133590+03:00 debian CRON[4026563]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:54:01.136825+03:00 debian CRON[4026563]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:55:01.145778+03:00 debian CRON[4026572]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:55:01.148735+03:00 debian CRON[4026572]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:56:01.161806+03:00 debian CRON[4026581]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:56:01.168537+03:00 debian CRON[4026581]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:57:01.177163+03:00 debian CRON[4026589]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:57:01.180326+03:00 debian CRON[4026589]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:58:01.189187+03:00 debian CRON[4026596]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:58:01.192259+03:00 debian CRON[4026596]: pam_unix(cron:session): session closed for user root
+2025-06-19T12:59:01.204853+03:00 debian CRON[4026603]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T12:59:01.211690+03:00 debian CRON[4026603]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:00:01.220401+03:00 debian CRON[4026610]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:00:01.223248+03:00 debian CRON[4026610]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:01:01.236268+03:00 debian CRON[4026619]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:01:01.249384+03:00 debian CRON[4026619]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:02:01.263846+03:00 debian CRON[4026627]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:02:01.270659+03:00 debian CRON[4026627]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:03:01.283692+03:00 debian CRON[4026635]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:03:01.296968+03:00 debian CRON[4026635]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:04:01.307163+03:00 debian CRON[4026642]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:04:01.310379+03:00 debian CRON[4026642]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:05:01.323322+03:00 debian CRON[4026652]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:05:01.337011+03:00 debian CRON[4026652]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:05:26.208666+03:00 debian sshd[4026655]: Accepted password for root from 10.100.102.19 port 36208 ssh2
+2025-06-19T13:05:26.210127+03:00 debian sshd[4026655]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:05:26.215164+03:00 debian systemd-logind[592]: New session 6957 of user root.
+2025-06-19T13:05:26.370805+03:00 debian sshd[4026655]: pam_env(sshd:session): deprecated reading of user environment enabled
+2025-06-19T13:05:30.083440+03:00 debian sshd[4026655]: Received disconnect from 10.100.102.19 port 36208:11: disconnected by user
+2025-06-19T13:05:30.083702+03:00 debian sshd[4026655]: Disconnected from user root 10.100.102.19 port 36208
+2025-06-19T13:05:30.083857+03:00 debian sshd[4026655]: pam_unix(sshd:session): session closed for user root
+2025-06-19T13:05:30.219568+03:00 debian systemd-logind[592]: Session 6957 logged out. Waiting for processes to exit.
+2025-06-19T13:05:30.222514+03:00 debian systemd-logind[592]: Removed session 6957.
+2025-06-19T13:05:38.402697+03:00 debian sshd[4026665]: Accepted password for root from 10.100.102.19 port 47728 ssh2
+2025-06-19T13:05:38.404546+03:00 debian sshd[4026665]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:05:38.409233+03:00 debian systemd-logind[592]: New session 6958 of user root.
+2025-06-19T13:05:38.566083+03:00 debian sshd[4026665]: pam_env(sshd:session): deprecated reading of user environment enabled
+2025-06-19T13:05:38.641381+03:00 debian sshd[4026665]: Received disconnect from 10.100.102.19 port 47728:11: disconnected by user
+2025-06-19T13:05:38.641820+03:00 debian sshd[4026665]: Disconnected from user root 10.100.102.19 port 47728
+2025-06-19T13:05:38.642434+03:00 debian sshd[4026665]: pam_unix(sshd:session): session closed for user root
+2025-06-19T13:05:38.668567+03:00 debian systemd-logind[592]: Session 6958 logged out. Waiting for processes to exit.
+2025-06-19T13:05:38.670759+03:00 debian systemd-logind[592]: Removed session 6958.
+2025-06-19T13:06:01.347192+03:00 debian CRON[4026683]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:06:01.350158+03:00 debian CRON[4026683]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:07:01.363290+03:00 debian CRON[4026714]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:07:01.369640+03:00 debian CRON[4026714]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:08:01.378251+03:00 debian CRON[4026721]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:08:01.381234+03:00 debian CRON[4026721]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:09:01.387685+03:00 debian CRON[4026728]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:09:01.388544+03:00 debian CRON[4026729]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:09:01.391188+03:00 debian CRON[4026729]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:09:01.391412+03:00 debian CRON[4026728]: pam_unix(cron:session): session closed for user root
+2025-06-19T13:09:38.154669+03:00 debian sshd[4026777]: Accepted password for root from 10.100.102.19 port 37812 ssh2
+2025-06-19T13:09:38.156234+03:00 debian sshd[4026777]: pam_unix(sshd:session): session opened for user root(uid=0) by (uid=0)
+2025-06-19T13:09:38.161216+03:00 debian systemd-logind[592]: New session 6964 of user root.
+2025-06-19T13:09:38.315252+03:00 debian sshd[4026777]: pam_env(sshd:session): deprecated reading of user environment enabled

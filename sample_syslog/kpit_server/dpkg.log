@@ -1,0 +1,24 @@
+2025-06-19 12:48:20 startup archives unpack
+2025-06-19 12:48:20 install libpcap0.8:amd64 <none> 1.10.3-1
+2025-06-19 12:48:20 status triggers-pending libc-bin:amd64 2.36-9+deb12u10
+2025-06-19 12:48:20 status half-installed libpcap0.8:amd64 1.10.3-1
+2025-06-19 12:48:20 status triggers-pending man-db:amd64 2.11.2-2
+2025-06-19 12:48:20 status unpacked libpcap0.8:amd64 1.10.3-1
+2025-06-19 12:48:20 install tcpdump:amd64 <none> 4.99.3-1
+2025-06-19 12:48:20 status half-installed tcpdump:amd64 4.99.3-1
+2025-06-19 12:48:21 status unpacked tcpdump:amd64 4.99.3-1
+2025-06-19 12:48:21 startup packages configure
+2025-06-19 12:48:21 configure libpcap0.8:amd64 1.10.3-1 <none>
+2025-06-19 12:48:21 status unpacked libpcap0.8:amd64 1.10.3-1
+2025-06-19 12:48:21 status half-configured libpcap0.8:amd64 1.10.3-1
+2025-06-19 12:48:21 status installed libpcap0.8:amd64 1.10.3-1
+2025-06-19 12:48:21 configure tcpdump:amd64 4.99.3-1 <none>
+2025-06-19 12:48:21 status unpacked tcpdump:amd64 4.99.3-1
+2025-06-19 12:48:21 status half-configured tcpdump:amd64 4.99.3-1
+2025-06-19 12:48:21 status installed tcpdump:amd64 4.99.3-1
+2025-06-19 12:48:21 trigproc man-db:amd64 2.11.2-2 <none>
+2025-06-19 12:48:21 status half-configured man-db:amd64 2.11.2-2
+2025-06-19 12:48:22 status installed man-db:amd64 2.11.2-2
+2025-06-19 12:48:22 trigproc libc-bin:amd64 2.36-9+deb12u10 <none>
+2025-06-19 12:48:22 status half-configured libc-bin:amd64 2.36-9+deb12u10
+2025-06-19 12:48:22 status installed libc-bin:amd64 2.36-9+deb12u10
